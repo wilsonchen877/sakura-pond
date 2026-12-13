@@ -1,5 +1,7 @@
 # Sakura Pond — A Cozy Cat Fishing Day 🌸🐱🎣
 
+[![make.fun competition](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200) [![rank](https://make.fun/badge/best-fishing-game-20261213-1200/wilsonchen877/sakura-pond/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200) [![reward](https://make.fun/badge/best-fishing-game-20261213-1200/wilsonchen877/sakura-pond/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+
 A complete, original, hand-drawn storybook fishing game in **one self-contained HTML file**.
 Mochi the cat has three minutes of daylight on a wooden dock under the cherry blossoms.
 Cast into the pond, hook what bites, fight it in, fill the basket, sell it at the dock
