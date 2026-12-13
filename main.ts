@@ -22,6 +22,11 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
+// Sakura Pond: a cozy cat fishing day under the cherry blossoms (cast, hook, tension
+// reeling, ten fish species, a dock shop with gear upgrades, and a three-minute sunset).
+const entryTitle = 'Sakura Pond';
+console.log(`Handing in ${entryTitle}: game/ and screenshots/ beside this file.`);
+
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
